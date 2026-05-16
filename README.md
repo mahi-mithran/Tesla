@@ -80,7 +80,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/your-username/TSLA-Advanced-Stock-Analysis.git
+git clone https://github.com/mahi-mithran/Tesla
 cd TSLA-Advanced-Stock-Analysis
 
 Install required packages:
